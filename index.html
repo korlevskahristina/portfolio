@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Hristina Korlevska, QA Engineer experienced in web and mobile testing, test automation, and quality coordination.">
+  <meta name="description" content="Hristina Korlevska — QA Engineer in Berlin. Test automation with Playwright and TypeScript, API and performance testing, and AI-assisted QA.">
+  <meta name="theme-color" content="#f4f1ea">
   <title>Hristina Korlevska | QA Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -15,234 +16,278 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="Homepage">Hristina Korlevska</a>
+      <a href="#top" class="brand" aria-label="Back to top">HK<span class="brand-dot">.</span></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About Me</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section id="home" class="hero section">
+    <!-- Hero -->
+    <section id="top" class="hero">
       <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">Professional Portfolio</p>
-          <h1>Hi, I'm <span class="accent">Hristina Korlevska</span>.</h1>
-          <p class="lead">
-            Dedicated QA Engineer with a strong background in testing web and mobile applications.
-            Proficient with industry-standard testing tools and technologies, with experience in test automation,
-            quality coordination, and delivering reliable software.
+        <div class="hero-text">
+          <p class="kicker"><span class="status-dot" aria-hidden="true"></span>QA Engineer · Berlin, Germany</p>
+          <h1>Hristina<br>Korlevska</h1>
+          <p class="hero-lead">
+            I make sure software does what it promises: test automation with
+            <em>Playwright &amp; TypeScript</em>, API and performance testing,
+            and AI-assisted QA that lets teams ship with confidence.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Get in Touch</a>
-            <a class="btn btn-secondary" href="#experience">View Experience</a>
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="#experience">See my work <span aria-hidden="true">→</span></a>
           </div>
         </div>
-        <div class="hero-card" aria-hidden="true">
-          <div class="avatar-placeholder">HK</div>
-          <ul class="hero-highlights">
-            <li><strong>Role:</strong> QA Engineer</li>
-            <li><strong>Focus:</strong> Web &amp; Mobile Testing, Automation</li>
-            <li><strong>Experience:</strong> QA, Coordination &amp; Product Leadership</li>
+
+        <aside class="glance" aria-label="At a glance">
+          <p class="glance-title">At a glance</p>
+          <dl>
+            <div><dt>Now</dt><dd>QA Engineer at Krieger Digital</dd></div>
+            <div><dt>Focus</dt><dd>Test automation, API &amp; performance testing, AI-assisted QA</dd></div>
+            <div><dt>Daily stack</dt><dd>Playwright · TypeScript · Postman · k6 · Jenkins</dd></div>
+            <div><dt>Based in</dt><dd>Berlin, Germany</dd></div>
+            <div><dt>Speaks</dt><dd>English · German · Macedonian</dd></div>
+          </dl>
+          <p class="glance-status"><span class="status-dot" aria-hidden="true"></span>Open to new opportunities</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About + numbers -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="section-label"><span class="num">01</span> About</div>
+        <div class="about-body">
+          <p class="about-lead">
+            Dedicated QA Engineer with a strong background in testing web and mobile
+            applications, focused on modern software quality practices.
+          </p>
+          <p>
+            I build and maintain end-to-end, regression and functional test suites, design
+            automation frameworks from scratch, and wire them into CI so problems surface
+            before release. I also work hands-on with AI tools — Claude Code, GitHub Copilot
+            and custom code-review agents — to support code quality, speed up feature delivery
+            and cut manual effort.
+          </p>
+          <p>
+            Along the way I've also led teams: coordinating a QA group of twelve, recruiting and mentoring
+            juniors, and running production for a 3D/AR product team.
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label"><span class="num">02</span> Experience</div>
+          <h2>Where I've worked</h2>
+        </div>
+
+        <ol class="jobs">
+          <li class="job">
+            <div class="job-when">11/2024 — present <span class="head">Current</span></div>
+            <div class="job-main">
+              <h3>QA Engineer</h3>
+              <p class="job-org">Krieger Digital <span class="muted">(Krieger Gruppe)</span></p>
+              <ul>
+                <li>Expanded functional, regression and end-to-end suites from 600 to <strong>1,300+ test cases</strong>.</li>
+                <li>Migrated the automation framework from <strong>Puppeteer to Playwright</strong> (TypeScript), improving stability and maintainability.</li>
+                <li>Built an <strong>AI agent for automated code reviews</strong>, reducing manual review effort by 30%.</li>
+                <li>Integrated AI tools into development and QA workflows: <strong>+30% productivity</strong>, <strong>+20% test coverage</strong>.</li>
+                <li>Maintained Jenkins pipelines that automate test execution, reporting and result analysis.</li>
+              </ul>
+              <ul class="chips" aria-label="Tools used">
+                <li>Playwright</li><li>TypeScript</li><li>Jenkins</li><li>Swagger</li><li>GitHub Copilot</li><li>Claude Code</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job-when">10/2021 — 11/2024</div>
+            <div class="job-main">
+              <h3>QA Engineer &amp; QA Coordinator</h3>
+              <p class="job-org">Aristocrat Interactive</p>
+              <ul>
+                <li>Designed and built a custom <strong>BDD test automation framework from scratch</strong> with Playwright and Cucumber, reducing test cycle time by 40%.</li>
+                <li>Automated REST API tests with Postman and ran functional, regression and exploratory testing.</li>
+                <li>Led a QA team of <strong>12</strong>, planning and coordinating test activities across the team.</li>
+                <li>Reviewed and refined test plans and scripts for consistency and coverage (<strong>100+ new test cases</strong>).</li>
+                <li>Recruited, trained and mentored <strong>7 junior QA engineers</strong>.</li>
+              </ul>
+              <ul class="chips" aria-label="Tools used">
+                <li>Playwright</li><li>Cucumber</li><li>Postman</li><li>k6</li><li>Jenkins</li><li>MongoDB</li><li>Kibana</li><li>AWS</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job-when">11/2020 — 10/2021</div>
+            <div class="job-main">
+              <h3>Product Team Lead</h3>
+              <p class="job-org">Cylindo <span class="muted">(now part of Chaos)</span></p>
+              <ul>
+                <li>Led a team of <strong>7</strong>, coordinating production to meet customer requirements and targets.</li>
+                <li>Monitored individual and team performance.</li>
+                <li>Managed team recruitment, conducting <strong>40+ interviews</strong>.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job-when">11/2019 — 10/2020</div>
+            <div class="job-main">
+              <h3>QA &amp; Data Analyst</h3>
+              <p class="job-org">Cylindo <span class="muted">(now part of Chaos)</span></p>
+              <ul>
+                <li>Tested 3D/AR model performance across devices and operating systems.</li>
+                <li>Performed functional testing of AR models — behaviour, interactions and responses to user input.</li>
+                <li>Reviewed 3D assets (models, textures, materials, lighting) and flagged visual issues such as geometry errors, texture artifacts and UV mapping problems.</li>
+                <li>Used Cylindo's in-house tools for 3D/AR review and testing.</li>
+              </ul>
+              <ul class="chips" aria-label="Tools used">
+                <li>In-house tools</li><li>3D/AR testing</li><li>Cross-device testing</li><li>Visual QA</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="edu">
+          <div class="job-when">2015 — 2019</div>
+          <div class="job-main">
+            <p class="edu-label">Education</p>
+            <h3>B.Sc. Computer Science &amp; Communications Engineering</h3>
+            <p class="job-org">University St. Kliment Ohridski <span class="muted">· Faculty of Information and Communication Technologies</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label"><span class="num">03</span> Skills</div>
+          <h2>Toolkit</h2>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Test automation</h3>
+            <ul><li>Playwright</li><li>Cucumber</li><li>Puppeteer</li><li>TypeScript</li><li>JavaScript</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>API &amp; performance</h3>
+            <ul><li>Postman</li><li>Swagger / OpenAPI</li><li>k6</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>CI/CD &amp; DevOps</h3>
+            <ul><li>Jenkins</li><li>Docker</li><li>Git</li><li>AWS</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>AI-assisted development</h3>
+            <ul><li>Claude Code</li><li>GitHub Copilot</li><li>AI code-review agents</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Testing types</h3>
+            <ul><li>End-to-end</li><li>Regression</li><li>Functional</li><li>API</li><li>Performance</li><li>Cross-device &amp; mobile</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Management &amp; data</h3>
+            <ul><li>Jira</li><li>TestRail</li><li>Confluence</li><li>MongoDB</li><li>Kibana</li></ul>
+          </div>
+        </div>
+
+        <div class="langs">
+          <h3>Languages</h3>
+          <ul>
+            <li><span>English</span><span class="level"><i style="--w:90%"></i></span><span class="muted">Full professional</span></li>
+            <li><span>German</span><span class="level"><i style="--w:45%"></i></span><span class="muted">Limited working</span></li>
+            <li><span>Macedonian</span><span class="level"><i style="--w:100%"></i></span><span class="muted">Native</span></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
+    <!-- Certifications -->
+    <section id="certifications" class="section">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Introduction</p>
-          <h2>About Me</h2>
+        <div class="section-head">
+          <div class="section-label"><span class="num">04</span> Certifications</div>
+          <h2>Always learning</h2>
         </div>
-        <div class="about-grid">
-          <p>
-            I am a detail-oriented QA Engineer experienced in collaborating with developers and stakeholders across all
-            phases of the Product Development Lifecycle. I focus on building effective test strategies, maintaining
-            high-quality standards, and ensuring products are reliable and user-ready.
-          </p>
-          <p>
-            My experience includes developing and maintaining test plans and cases, implementing BDD test automation
-            frameworks, automating REST API tests, and performing functional, regression, and exploratory testing.
-            I also enjoy mentoring team members and coordinating QA activities to help teams deliver with confidence.
-          </p>
-        </div>
+        <ul class="certs">
+          <li><span class="cert-date">03/2026</span><span class="cert-name">Introduction to Model Context Protocol</span><span class="cert-org">Anthropic</span></li>
+          <li><span class="cert-date">03/2026</span><span class="cert-name">Claude with the Anthropic API</span><span class="cert-org">Anthropic</span></li>
+          <li><span class="cert-date">03/2026</span><span class="cert-name">Claude Code in Action</span><span class="cert-org">Anthropic</span></li>
+          <li><span class="cert-date">09/2024</span><span class="cert-name">Cucumber Playwright TypeScript Automation Framework</span><span class="cert-org">Udemy</span></li>
+          <li><span class="cert-date">05/2024</span><span class="cert-name">Selenium WebDriver with Java</span><span class="cert-org">Udemy</span></li>
+          <li><span class="cert-date">11/2023</span><span class="cert-name">AWS Certified Cloud Practitioner CLF-C02</span><span class="cert-org">Udemy</span></li>
+          <li><span class="cert-date">07/2023</span><span class="cert-name">Playwright JS Automation Testing</span><span class="cert-org">Udemy</span></li>
+          <li><span class="cert-date">06/2021</span><span class="cert-name">Microsoft Certified: Azure AI Fundamentals (AI-900)</span><span class="cert-org">Microsoft</span></li>
+          <li><span class="cert-date">06/2021</span><span class="cert-name">AIBIZ – Artificial Intelligence for Business</span><span class="cert-org">CertNexus</span></li>
+          <li><span class="cert-date">04/2021</span><span class="cert-name">Software Testing (Manual)</span><span class="cert-org">Brainster</span></li>
+        </ul>
       </div>
     </section>
 
-    <section id="experience" class="section section-alt">
+    <!-- Side projects -->
+    <section id="projects" class="section">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Career</p>
-          <h2>Experience</h2>
+        <div class="section-head">
+          <div class="section-label"><span class="num">05</span> Projects</div>
+          <h2>Side projects</h2>
         </div>
-        <div class="timeline">
-          <article class="card timeline-item">
-            <div class="timeline-meta">
-              <h3>QA Engineer</h3>
-              <p class="company">Krieger Digital &mdash; Berlin, Germany</p>
-              <p class="date">Nov 2024 – Present</p>
-            </div>
-            <ul>
-              <li>Migrated automation tests from Puppeteer to Playwright, ensuring improved test stability.</li>
-              <li>Developed and maintained automation test suites in Playwright, covering functional, regression, and end-to-end scenarios.</li>
-              <li>Maintained Jenkins pipelines to automate test execution, reporting, and result analysis.</li>
-              <li>Conducted performance test monitoring to identify potential bottlenecks and optimize responsiveness.</li>
-            </ul>
-          </article>
-
-          <article class="card timeline-item">
-            <div class="timeline-meta">
-              <h3>QA Engineer &amp; QA Coordinator</h3>
-              <p class="company">BtoBet</p>
-              <p class="date">Oct 2023 – Present</p>
-            </div>
-            <ul>
-              <li>Collaborated with developers and stakeholders across all phases of the Product Development Lifecycle.</li>
-              <li>Coordinated all activities within the team and supervised a team of 12 members.</li>
-              <li>Reviewed test scripts and test plans to ensure they were consistent, up to date, and complete.</li>
-            </ul>
-          </article>
-
-          <article class="card timeline-item">
-            <div class="timeline-meta">
-              <h3>QA Engineer</h3>
-              <p class="company">BtoBet</p>
-              <p class="date">Oct 2021 – Present</p>
-            </div>
-            <ul>
-              <li>Developed and maintained test plans and test cases (100+ written cases).</li>
-              <li>Developed and implemented a custom BDD test automation framework from scratch with Playwright and Cucumber, reducing test cycle time by 40% through automated test scripts.</li>
-              <li>Automated REST API tests using Postman.</li>
-              <li>Performed functional, regression, and exploratory testing, contributing to releases with 90% reduced defects.</li>
-              <li>Supported team recruitment and mentoring, training 10 junior QAs over two years.</li>
-            </ul>
-          </article>
-
-          <article class="card timeline-item">
-            <div class="timeline-meta">
-              <h3>Product Team Lead</h3>
-              <p class="company">Cylindo (part of Chaos)</p>
-              <p class="date">Nov 2020 – Oct 2021</p>
-            </div>
-            <ul>
-              <li>Organized all activities within the team and supervised a team of 7 members.</li>
-              <li>Coordinated production activities to meet customer requirements and production targets.</li>
-              <li>Led team recruitment efforts, conducting more than 40 interviews.</li>
-            </ul>
-          </article>
-
-          <article class="card timeline-item">
-            <div class="timeline-meta">
-              <h3>QA &amp; Data Analyst</h3>
-              <p class="company">Cylindo (part of Chaos)</p>
-              <p class="date">Nov 2019 – Oct 2020</p>
-            </div>
-            <ul>
-              <li>Evaluated model performance across different devices and operating systems.</li>
-              <li>Performed functional testing of AR models to verify behavior, interactions, and responses to user input.</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="section-heading" style="margin-top: 2.5rem;">
-          <p class="eyebrow">Education</p>
-          <h2 style="font-size: 1.5rem;">Education</h2>
-        </div>
-        <article class="card timeline-item">
-          <div class="timeline-meta">
-            <h3>Bachelor of Science in Computer Science and Communications Engineering</h3>
-            <p class="date">2015 – 2019</p>
-          </div>
-        </article>
+        <ul class="projects">
+          <li>
+            <p class="proj-state">In progress</p>
+            <h3>LernZeit</h3>
+            <p>Learn German from today's news, at your level.</p>
+          </li>
+          <li>
+            <p class="proj-state">In progress</p>
+            <h3>Flight Deals Tracker</h3>
+            <p>Finds the cheapest return flights, anywhere.</p>
+          </li>
+          <li>
+            <p class="proj-state">In progress</p>
+            <h3>Green Fever</h3>
+            <p>A plant tracker for our garden, built with a friend.</p>
+          </li>
+          <li>
+            <p class="proj-state proj-explore">Exploring</p>
+            <h3>AI agents in QA</h3>
+            <p>Using AI agents and AI-assisted engineering in day-to-day testing.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section id="skills" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Capabilities</p>
-          <h2>Skills</h2>
-        </div>
-        <div class="skills-grid">
-          <article class="card skill-group">
-            <h3>Automation &amp; Test Tools</h3>
-            <ul class="tags">
-              <li>Playwright</li>
-              <li>Cucumber</li>
-              <li>Postman</li>
-              <li>k6</li>
-              <li>Jenkins</li>
-              <li>Git</li>
-              <li>Swagger</li>
-              <li>MongoDB</li>
-              <li>Kibana</li>
-              <li>AWS Services</li>
-            </ul>
-          </article>
-          <article class="card skill-group">
-            <h3>Programming &amp; Product Management</h3>
-            <ul class="tags">
-              <li>TypeScript</li>
-              <li>JavaScript</li>
-              <li>Jira</li>
-              <li>TestRail</li>
-              <li>Confluence</li>
-            </ul>
-          </article>
-          <article class="card skill-group">
-            <h3>Languages</h3>
-            <ul class="tags">
-              <li>English – Full Professional Proficiency</li>
-              <li>German – Intermediate Proficiency</li>
-              <li>Macedonian – Native Proficiency</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Connect</p>
-          <h2>Contact</h2>
-        </div>
-        <div class="contact-grid">
-          <div class="card contact-info">
-            <p>
-              I’m open to professional opportunities, collaborations, and networking.
-              Feel free to reach out using the form below.
-            </p>
-            <ul class="contact-list">
-              <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/korlevskahristina/" target="_blank" rel="noopener noreferrer">linkedin.com/in/korlevskahristina</a></li>
-            </ul>
-          </div>
-
-          <form class="card contact-form" id="contact-form" novalidate>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" autocomplete="name" required>
-
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-
-            <button type="submit" class="btn btn-primary">Send Message</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </form>
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <div class="section-label"><span class="num">06</span> Contact</div>
+        <h2>Looking for someone to own quality on your team?</h2>
+        <p class="contact-lead">I'm open to new QA and test automation opportunities. The quickest way to reach me is email.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary btn-lg" href="mailto:korlevska.hristina@gmail.com">korlevska.hristina@gmail.com</a>
+          <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/korlevskahristina/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -250,8 +295,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year"></span> Hristina Korlevska. All rights reserved.</p>
-      <a href="#home">Back to top</a>
+      <p>© <span id="year"></span> Hristina Korlevska</p>
     </div>
   </footer>
 
